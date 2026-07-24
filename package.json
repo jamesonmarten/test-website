@@ -1,0 +1,25 @@
+{
+  "name": "static-site-boilerplate",
+  "version": "1.0.0",
+  "description": "A fast, minimal, and customizable boilerplate for building modern business websites",
+  "main": "index.html",
+  "scripts": {
+    "create": "node create-site.js",
+    "generate": "node generate-pages.js",
+    "setup": "bash setup.sh"
+  },
+  "keywords": [
+    "static-site",
+    "boilerplate",
+    "business-website",
+    "html",
+    "css",
+    "javascript",
+    "vercel"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

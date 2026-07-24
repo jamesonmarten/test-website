@@ -1,0 +1,102 @@
+{
+  "site": {
+    "title": "Test website",
+    "description": "lets test websites in pewaukee wisconsin",
+    "url": "https://yoursite.com",
+    "logo": "",
+    "faviconUrl": "https://yoursite.com/favicon.ico"
+  },
+  "branding": {
+    "primaryColor": "#09090b",
+    "secondaryColor": "#18181b",
+    "accentColor": "#06b6d4",
+    "accentDark": "#0891b2",
+    "textColor": "#f8fafc",
+    "textMuted": "#94a3b8",
+    "cardBg": "#18181b",
+    "borderColor": "#404043"
+  },
+  "nav": {
+    "links": [
+      {
+        "text": "About",
+        "href": "about.html"
+      },
+      {
+        "text": "Services",
+        "href": "services.html"
+      },
+      {
+        "text": "Projects",
+        "href": "projects.html"
+      },
+      {
+        "text": "Team",
+        "href": "team.html"
+      },
+      {
+        "text": "Blog",
+        "href": "blog.html"
+      },
+      {
+        "text": "Get Started",
+        "href": "contact.html",
+        "cta": true
+      }
+    ]
+  },
+  "hero": {
+    "badge": "yes",
+    "headline": "Let's get started today!",
+    "subheadline": "lets test websites in pewaukee wisconsin",
+    "ctaPrimary": {
+      "text": "Get Started",
+      "url": "contact.html"
+    },
+    "ctaSecondary": {
+      "text": "Learn More",
+      "url": "services.html"
+    }
+  },
+  "partners": {
+    "title": "Trusted by Leading Businesses",
+    "logos": []
+  },
+  "services": [
+    {
+      "icon": "🎯",
+      "title": "Custom service 1",
+      "description": "Here is a description of a custom service",
+      "link": "services.html"
+    },
+    {
+      "icon": "🎯",
+      "title": "Custom Product 2",
+      "description": "",
+      "link": "services.html"
+    }
+  ],
+  "team": [
+    {
+      "name": "Eddie Haskell",
+      "role": "The Big Dawg",
+      "photoUrl": ""
+    }
+  ],
+  "blog": [],
+  "contact": {
+    "email": "youngnthepimp+testboilerplate@gmail.com",
+    "phone": "2628675309",
+    "address": "123 main street",
+    "formspreeEndpoint": ""
+  },
+  "social": {
+    "twitter": "",
+    "linkedin": "",
+    "instagram": "",
+    "youtube": ""
+  },
+  "footer": {
+    "copyright": "© 2026 Test website. All rights reserved."
+  }
+}
